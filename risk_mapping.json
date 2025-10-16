@@ -1,0 +1,96 @@
+{
+  "rules": [
+    {
+      "match": {"source": "bandit", "test_id": "B608"},
+      "risk": {
+        "category": "revenue_exposure",
+        "title": "SQL Injection Risk",
+        "impact": "User-controlled SQL execution may lead to data leakage and revenue loss",
+        "timeline": "Immediate"
+      }
+    },
+    {
+      "match": {"source": "bandit", "test_id": "B102"},
+      "risk": {
+        "category": "operational_disruption",
+        "title": "Use of exec()",
+        "impact": "Arbitrary code execution could disrupt operations and compromise systems",
+        "timeline": "Within 30 days"
+      }
+    },
+    {
+      "match": {"source": "bandit", "test_id": "B105"},
+      "risk": {
+        "category": "compliance_penalty",
+        "title": "Hardcoded Password",
+        "impact": "Credentials leaked in code can cause data exposure and compliance violations",
+        "timeline": "Immediate"
+      }
+    },
+    {
+      "match": {"source": "bandit", "test_id": "B303"},
+      "risk": {
+        "category": "reputational_damage",
+        "title": "Weak Hash Algorithm (MD5/SHA1)",
+        "impact": "Weak hashing undermines data integrity and customer trust",
+        "timeline": "Within 60 days"
+      }
+    },
+    {
+      "match": {"source": "bandit", "test_id": "B301"},
+      "risk": {
+        "category": "operational_disruption",
+        "title": "Pickle Deserialization",
+        "impact": "Unsafe deserialization may allow code execution and downtime",
+        "timeline": "Within 30 days"
+      }
+    },
+    {
+      "match": {"source": "bandit", "test_id": "B501"},
+      "risk": {
+        "category": "reputational_damage",
+        "title": "Request without certificate verification",
+        "impact": "Network requests without TLS verification risk MITM and data exposure",
+        "timeline": "Within 30 days"
+      }
+    },
+
+    {
+      "match": {"source": "pip-audit", "severity": "CRITICAL"},
+      "risk": {
+        "category": "compliance_penalty",
+        "title": "Critical dependency vulnerability",
+        "impact": "Known critical vulnerability in third-party package may lead to breach and regulatory penalties",
+        "timeline": "Immediate"
+      }
+    },
+    {
+      "match": {"source": "pip-audit", "severity": "HIGH"},
+      "risk": {
+        "category": "revenue_exposure",
+        "title": "High severity dependency vulnerability",
+        "impact": "High-severity flaw in dependency may cause data loss or service disruption impacting revenue",
+        "timeline": "Within 30 days"
+      }
+    },
+
+    {
+      "match": {"source": "pylint", "severity": "HIGH"},
+      "risk": {
+        "category": "operational_disruption",
+        "title": "High-severity code quality issue",
+        "impact": "Bug-prone or unsafe code can lead to outages and incident recovery costs",
+        "timeline": "Within 60 days"
+      }
+    },
+    {
+      "match": {"source": "pylint", "severity": "MEDIUM"},
+      "risk": {
+        "category": "technical_debt",
+        "title": "Maintainability concern",
+        "impact": "Poor maintainability slows delivery and increases long-term costs",
+        "timeline": "Within 90 days"
+      }
+    }
+  ]
+}

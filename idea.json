@@ -1,0 +1,78 @@
+{
+    "project": "Repository to Business Risk Translator - MVP",
+    "goal": "Automatically map a repository’s technical issues to business risks and generate plain-language reports.",
+    "core_features": [
+      {
+        "name": "Repo Connector",
+        "description": "Accept GitHub/GitLab repo URL or upload a zip. Limit to one language (e.g., Python or JavaScript).",
+        "deliverable": "Upload form or URL input with validation."
+      },
+      {
+        "name": "Code Analysis Engine",
+        "description": "Integrate with an existing static analysis tool (Bandit for Python / ESLint for JS) to collect security and quality issues.",
+        "deliverable": "Parser that extracts issues with severity levels and line numbers."
+      },
+      {
+        "name": "Risk Mapping Engine",
+        "description": "Use a simple lookup table to connect vulnerabilities to business risks (e.g., SQL injection → revenue exposure).",
+        "deliverable": "JSON/YAML rules mapping technical issues to 3–4 business risk categories."
+      },
+      {
+        "name": "Report Generator",
+        "description": "Produce an executive-friendly report with risk summary, priority ranking, suggested timeline, and business impact using templates or LLM.",
+        "deliverable": "Board-ready report in PDF or HTML."
+      },
+      {
+        "name": "UI / Output",
+        "description": "Minimal web dashboard or CLI to upload repos and view/download reports.",
+        "deliverable": "Streamlit or simple HTML interface."
+      }
+    ],
+    "tech_stack": {
+      "backend": ["Python", "FastAPI", "Flask"],
+      "frontend": ["Streamlit", "Basic HTML/CSS"],
+      "static_analysis": ["Bandit", "ESLint", "SonarQube API (optional)"],
+      "risk_mapping": "JSON/YAML configuration for mapping technical issues to business impact.",
+      "report_generation": ["OpenAI/Gemini API", "Jinja2 templates"]
+    },
+    "implementation_roadmap": [
+      {
+        "week": 1,
+        "tasks": [
+          "Select supported language and analysis tool.",
+          "Build script to run static analysis and parse results."
+        ]
+      },
+      {
+        "week": 2,
+        "tasks": [
+          "Draft mapping rules for top 5 vulnerabilities → 3–4 risk types.",
+          "Hardcode example business impact statements for each rule."
+        ]
+      },
+      {
+        "week": 3,
+        "tasks": [
+          "Create report template.",
+          "Integrate simple LLM or templating engine for natural language generation.",
+          "Develop minimal CLI or web interface."
+        ]
+      },
+      {
+        "week": 4,
+        "tasks": [
+          "Add risk scoring and prioritization.",
+          "Export reports as PDF or HTML.",
+          "Test with sample repositories and iterate."
+        ]
+      }
+    ],
+    "excluded_for_now": [
+      "Multi-language repository support",
+      "Advanced financial modeling",
+      "CI/CD integration",
+      "Custom risk frameworks",
+      "Complex dashboards with graphs"
+    ]
+  }
+  

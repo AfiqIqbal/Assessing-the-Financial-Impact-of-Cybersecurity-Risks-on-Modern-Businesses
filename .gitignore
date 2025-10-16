@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit cache and logs
+.streamlit/cache/
+.streamlit/logs/
+
+# Reports and temp
+risk_report*.html
+reports/
+*.zip
+repo_analyze_*/
+
+# Jupyter
+.ipynb_checkpoints/

@@ -1,0 +1,28 @@
+﻿Automated Repository Risk Translation Platform  Abstract
+  
+
+
+
+Proposed Project Title
+	Repository to Business Risk Translator
+	Name of Guide
+	Adith M
+	Project Group
+Members in Project Group
+(Full Name and Register Number)
+	1. Abhiram
+2. Afiq
+3. Shadil
+	
+
+
+
+Abstract
+In today's software-driven businesses, technical vulnerabilities and code quality issues often go unnoticed by non-technical leadership, leading to costly breaches or delayed remediation. Existing code analysis tools reveal technical problems, but fail to translate them into actionable business language. Our proposed solution bridges this gap, providing automatic translation of repository analysis into executive-friendly business impact reports.
+The system architecture comprises two key subsystems: an automated code analysis engine capable of integrating with popular static analysis, vulnerability, and dependency scanning tools; and a business mapping engine that applies risk frameworks, financial models, and industry-specific templates. Upon uploading or linking a project repository, the system extracts technical problems (security flaws, reliability gaps, quality issues) and maps them to quantified business risks—such as revenue exposure, compliance penalties, or operational disruption.
+Leveraging natural language generation APIs, the system delivers board-ready reports with prioritized recommendations, timelines, and financial impact statements. This offers leadership clear visibility and enables rapid decision-making, ensuring technical issues are addressed based on true business value.
+Overall, our Automated Repository Risk Translation Platform provides a critical communication bridge, greatly enhancing risk management, compliance, and organizational efficiency across software projects.
+Abstract Prepared by
+Abhiram, Afiq, Shadil
+Approval of Guide & Signature
+[To be filled]

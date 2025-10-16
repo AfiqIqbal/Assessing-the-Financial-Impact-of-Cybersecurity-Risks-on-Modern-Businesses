@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#0b5ed7"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fb"
+textColor = "#000000"
+
+# Uncomment to enforce dark mode by default
+# base = "dark"
+# backgroundColor = "#0e1117"
+# secondaryBackgroundColor = "#161b22"
+# textColor = "#eef2f6"
